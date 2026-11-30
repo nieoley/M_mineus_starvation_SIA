@@ -1,0 +1,32 @@
+,Effect,df,F,p.value,source
+1,fed_star,"1, 24",0,0.987,pupw
+2,temp,"1, 24.00",1.52,0.229,pupw
+3,fed_star:temp,"1, 24",0.51,0.480,pupw
+4,temp,"1, 3.40",34.64 **,0.007,long
+5,fed_star,"1, 20.25",1.48,0.238,long
+6,temp:fed_star,"1, 17.69",1.13,0.302,long
+7,temp,"1, 24.00",0.38,0.542,adlong
+8,fed_star,"1, 24.00",1.24,0.276,adlong
+9,temp:fed_star,"1, 24.00",0.92,0.346,adlong
+10,temp,"1, 24",7.00 *,0.014,tote
+11,fed_star,"1, 24",0.02,0.879,tote
+12,temp:fed_star,"1, 24",1.82,0.190,tote
+13,temp,"1, 2.02",0.01,0.934,maxe
+14,fed_star,"1, 21.39",0,0.977,maxe
+15,temp:fed_star,"1, 22.87",4.49 *,0.045,maxe
+16,temp,"1, 4.73",8.69 *,0.034,dsepk
+17,fed_star,"1, 23.68",3.92 +,0.059,dsepk
+18,temp:fed_star,"1, 17.73",3.73 +,0.070,dsepk
+19,temp,"1, 23.17",2.14,0.157,eldpk
+20,fed_star,"1, 22.67",0.13,0.718,eldpk
+21,temp:fed_star,"1, 13.83",0.39,0.541,eldpk
+22,temp,"1, 24",2.22,0.149,ovip
+23,fed_star,"1, 24",0.72,0.404,ovip
+24,temp:fed_star,"1, 24",0,0.972,ovip
+25,temp,"1, 1.98",0.84,0.456,numa
+26,fed_star,"1, 21.96",0.09,0.772,numa
+27,temp:fed_star,"1, 19.61",4.91 *,0.039,numa
+28,temp,"1, 24",1.56,0.224,fegg
+29,fed_star,"1, 24",1.91,0.180,fegg
+30,temp:fed_star,"1, 24",0.85,0.365,fegg
+,,,,,
