@@ -1,0 +1,232 @@
+﻿#### Data dictionary####
+Author: Nicole Yu
+Description: Variable definitions for data sheets for the “Starvation reduces fecundity and alters resource allocation differentially for seasonal morphs of a polyphenic butterfly” manuscript stored in the dryad repository. Includes the following data files:
+* enum_data.csv ~ egg number data
+* fec_data.csv ~ fecundity data
+* Sia_data.csv ~ stable isotope analysis data
+
+
+### enum_data  —-------------------------------------------------------------------------------------------------------------
+description: egg number data, each row represents the number of eggs laid by a female in a day.
+
+## female_id
+definition: id of female butterfly individual who laid the egg
+expected values: “R022", "R024", "R033", "R036", "R037", "R038", "R040", "R042", "R043", "R045", "R046", "R047", "R052", "R055", "R059", "R078", "R088", "R090", "R118", "R120", "R121", "R122", "R123", "R152", "R162", "R169", "R178", "R187"
+
+## pup_weight
+definition: pupal weight of the female butterfly individual, recorded in grams (g)
+expected values: numerical value between “0.20441” and “0.32234”
+
+## mom
+definition: parentage of the female individual
+expected values: "3D1", "3T2", "1D1", "4D1"
+
+
+## fed_star
+definition: fed or starvation treatment
+expected values: “fed” or “starved”
+
+
+## temp
+Definition: temperature treatment in degrees Celsius
+expected values: “17” or “27”
+
+## treatment
+definition: character description of the treatment, combining starvation treatment and seasonal form
+expected values: “Fed WSF”, “Starved WSF”, “Fed DSF”, “Starved DSF”
+
+
+## harvest_date
+definition: day eggs were collected in the year 2020, denoted as “Month”/”Date”,
+expected values: character value
+
+## eld
+definition: day of the oviposition period
+expected values: integer value between 1 to 40
+
+## dse
+definition: day since eclosion
+expected values: integer value between 5 to 50
+
+## eggnum
+definition: number of eggs collected that day
+expected values: integer value between 0 to 36
+________________
+### fec_data —-------------------------------------------------------------------------------------------------------------
+Description: fecundity data, each row records the information and fecundity metrics of a unique female butterfly individual from the experiment
+
+
+## female_id
+definition: id of female butterfly individual 
+expected values: “R022", "R024", "R033", "R036", "R037", "R038", "R040", "R042", "R043", "R045", "R046", "R047", "R052", "R055", "R059", "R078", "R088", "R090", "R118", "R120", "R121", "R122", "R123", "R152", "R162", "R169", "R178", "R187"
+
+## mom
+definition: parentage of the female individual
+expected values: "3D1", "3T2", "1D1", "4D1"
+
+
+## fed_star
+definition: fed or starvation treatment
+expected values: “fed” or “starved”
+
+## treatment
+definition: character description of the treatment, combining starvation treatment and seasonal form
+expected values: “Fed WSF”, “Starved WSF”, “Fed DSF”, “Starved DSF”
+
+
+## sia_sampled
+definition: samples used for stable isotopes analysis
+expected values: “Yes" or "No" 
+
+
+## pup_weight
+definition: pupal weight of the female butterfly individual, recorded in grams (g)
+expected values: numerical value between 0.20441 to 0.32234
+
+
+## tot_eggnum 
+definition: total number of eggs laid by an individual female butterfly in their lifespan
+expected values: integer between 9 to 283
+
+
+## firstegg_dse
+definition: days since eclosion when the first egg was laid
+expected values: integer between 5 to 37
+
+
+## tot_eld
+definition: total length of oviposition period, i.e. days between the first and last egg laid by an individual
+expected values: integer between 5 to 39
+
+
+## pup_lar
+definition: length of days of butterfly in the larval and pupal stages
+expected values: integer between 28 to 55
+
+
+## adult_length
+definition: days an individual lives for from eclosion until death
+expected values: integer between 10 to 50
+
+
+## longevity
+definition: days an individual lives for until death, since hatching from an egg.
+expected values: integer between 39 to 101
+
+
+## num_adult
+definition: mean number of eggs per adult lifespan in days
+expected values: numerical value between 0.4418605 to 3.6
+
+
+## num_eld
+definition: mean number of eggs per length of oviposition period in days
+expected values: numerical value between 1 to 15.5
+
+
+## eld_peak
+definition: days from start of the oviposition period until the maximum number of eggs was laid in a day
+expected values: integer between 1 to 22
+
+
+## dse_peak
+definition: days since eclosion taken to peak in number of eggs laid per day
+expected values: integer between 7 to 40
+
+
+## max_egg
+definition: highest number of eggs laid in a day by an individual
+expected values: integer between 3 to 36
+
+
+
+
+________________
+
+
+### sia_data —-------------------------------------------------------------------------------------------------------------
+description: stable isotope results for egg, adult butterfly, and dietary resource samples
+
+
+## id
+definition: unique sample id for stable isotope sample
+expected values: 230 unique alphanumeric values
+
+
+## mom
+definition: parentage of the female individual, 
+expected values: "3D1", "3T2", "1D1", "4D1", NA for rows representing dietary resource (i.e. leaf or fruit) samples
+
+
+## samp 
+Definition: day of the oviposition period an egg sample is taken from
+expected values: integer between 0-22, NA for rows not representing butterfly egg samples
+
+
+## species
+Definition: species the sample is taken from
+expected values: "Musa sp.", "Microstegium ciliatum", "Mycalesis mineus"    
+
+
+## type 
+definition: type of sample 
+expected values: “fruit”, “leaf”, “egg”, “butterfly”
+
+
+## pup_weight
+definition: pupal weight of the female butterfly individual, recorded in grams (g)
+expected values: numerical value between “0.2351” and “0.32234”
+
+
+## fed_star
+definition: fed or starvation treatment
+expected values: “fed” or “starved”
+
+
+## temp
+Definition: temperature treatment in degrees Celsius
+expected values: “17”, “27”, NA for rows representing dietary resource (i.e. leaf or fruit) 
+
+
+## treatment
+definition: character description of the treatment, combining starvation treatment and seasonal form
+expected values: “Fed WSF”, “Starved WSF”, “Fed DSF”, “Starved DSF”
+
+
+## mass
+Definition: weight of stable isotope sample in milligrams (mg)
+expected values: numerical value between “0.297” and “5.071”
+
+
+## d13C
+definition: measure of the ratio of Carbon-13 and Carbon-12 stable isotopes in the sample compared to the standard
+expected values: negative numerical value between -25.4 to -13.6
+
+
+## d15N
+definition: measure of the ratio of Nitrogen-15 and Nitrogen-14 stable isotopes in the sample compared to the standard
+expected values: numerical value between -1.1 to 9.4
+
+
+## perN
+definition: percentage Nitrogen
+expected values: numerical value between 0.94 to 13.21
+
+
+## perC 
+definition: percentage Carbon
+expected values: numerical value between 40.43 to 56.2
+
+
+## dse   
+definition: day since eclosion
+expected values: integer value between 7 to 33
+
+
+## dse_bin
+definition: bin grouped into for day since eclosion when grouped per 5 days, e.g. bin 1 for 1-5 days, bin 2 for 6 to 10 days. 
+expected values: integer value between 1 to 20
+
+## CN
+Definition: C:N ratio
+expected values: numerical value between 3.384 to 46.649
