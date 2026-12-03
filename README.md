@@ -16,10 +16,10 @@ Nicole Yu - Data cleaning and archival (https://orcid.org/0009-0005-8383-0011)
 Butterflies were caught from Pok Fu Lam and Deep Water Bay, Hong Kong. Butterflies were reared at Kadoorie Biological Sciences Building, The University of Hong Kong.
 
 ### Experimental Framework
-Butterflu individuals were kept in separate cages inside Panasonic MIR-254-PE environmental chambers set at 17°C and 27°C.
+Butterfly individuals were kept in separate cages inside Panasonic MIR-254-PE environmental chambers set at 17°C and 27°C.
 
 Treatments: 
-Thermal - 17 degrees Celsius or 27 degrees Celsi22us
+Thermal - 17 degrees Celsius or 27 degrees Celsius
 Starvation - fed ad libitum or initial 4-day starvation upon eclosion as adults.
 
 Experiment duration: December 2020 to April 2021
